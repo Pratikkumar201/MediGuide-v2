@@ -16,6 +16,8 @@ dependencies = [
     "python-dotenv",
     "gradio>=4.0.0,<6.0.0",
     "requests>=2.31.0",
+    "groq>=1.5.0",
+    "litellm>=1.85.6",
 ]
 requires-python = ">=3.11,<3.14"
 
